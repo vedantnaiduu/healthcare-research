@@ -1,0 +1,7 @@
+.venv/
+.venv-scrape/
+.hyperresearch/
+research/temp/
+research/index/
+__pycache__/
+.DS_Store
